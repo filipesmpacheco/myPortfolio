@@ -7,13 +7,13 @@
 
 ## Resumo profissional
 
-Desenvolvedor Full Stack com experiência no desenvolvimento de aplicações web e mobile, utilizando **Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix e PostgreSQL**. Atuo na Audo — Tecnologia e Saúde no desenvolvimento e evolução de uma plataforma de saúde: implementação de novas funcionalidades, manutenção da aplicação, integração com APIs REST e aprimoramento da experiência dos usuários.
+Desenvolvedor Full Stack com experiência no desenvolvimento de aplicações web e mobile, utilizando **Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix e PostgreSQL**. Atuo na Audo — Tecnologia e Saúde no desenvolvimento e evolução de uma plataforma de saúde: implementação de novas funcionalidades, manutenção da aplicação, integração com APIs REST e aprimoramento da experiência dos usuários. **Pós-graduado em Análise de Dados e Inteligência Artificial (CESAR School)**, com experiência prática em **LLMs, engenharia de prompts, Claude Code e Claude empresarial**.
 
 Perfil **analítico, colaborativo e voltado para a resolução de problemas**: gosto de entender o negócio, propor melhorias e desenvolver soluções escaláveis que geram valor para usuários e para a equipe. **Inglês fluente**, com experiência de trabalho junto a profissionais da China, Índia, Trinidad e Tobago e Estados Unidos.
 
 ## Habilidades técnicas
 
-Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/LiveView · React · React Native · Swift · PostgreSQL · MySQL · SQL · HTML · CSS · APIs REST · Git
+Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/LiveView · React · React Native · Swift · PostgreSQL · MySQL · SQL · HTML · CSS · APIs REST · Git · LLMs · Engenharia de prompts · Claude Code · Claude (empresarial)
 
 ## Habilidades interpessoais
 
@@ -33,6 +33,7 @@ Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/Liv
 
 **Pós-graduação em Análise de Dados e Inteligência Artificial** — CESAR School
 *Jan 2025 — Mar 2026 (concluída)*
+Formação aplicada em dados e IA, com ênfase em **modelos de linguagem (LLMs)**, engenharia de prompts e uso de ferramentas de IA generativa no desenvolvimento de software.
 
 **Análise e Desenvolvimento de Sistemas** — Universidade de Fortaleza (UNIFOR)
 *Fev 2022 — Jul 2024*
@@ -50,6 +51,7 @@ Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/Liv
 - App mobile multiplataforma com React Native (Expo), React 19 e TypeScript, incluindo cliente de API gerado a partir de OpenAPI, TanStack Query e comunicação em tempo real via WebSocket (Phoenix Channels).
 - Backend em Elixir/Phoenix (arquitetura umbrella) com PostgreSQL, integração com servidor HAPI FHIR como fonte de dados clínicos e autenticação OAuth2/OIDC (SMART on FHIR).
 - Funcionalidades de organização de exames, questionários clínicos (FHIR Questionnaire) e sumarização com IA.
+- Uso diário de **Claude Code** e **Claude empresarial**: engenharia de prompts, geração e revisão de código, documentação e aceleração de entregas.
 - Integração frontend/backend, deploy com Docker e manutenção contínua com foco na experiência do usuário.
 
 ### Estagiário de Desenvolvimento Backend — AUDO · Tecnologia e Saúde

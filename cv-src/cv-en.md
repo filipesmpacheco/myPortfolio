@@ -7,13 +7,13 @@
 
 ## Professional summary
 
-Full Stack Developer experienced in building web and mobile applications with **Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix and PostgreSQL**. I work at Audo — Tecnologia e Saúde on the development and evolution of a healthcare platform: implementing new features, maintaining the application, integrating REST APIs and improving the user experience.
+Full Stack Developer experienced in building web and mobile applications with **Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix and PostgreSQL**. I work at Audo — Tecnologia e Saúde on the development and evolution of a healthcare platform: implementing new features, maintaining the application, integrating REST APIs and improving the user experience. **Postgraduate in Data Analysis and Artificial Intelligence (CESAR School)**, with hands-on experience in **LLMs, prompt engineering, Claude Code and Claude for Enterprise**.
 
 **Analytical, collaborative and problem-solving oriented**: I like to understand the business, propose improvements and build scalable solutions that create value for users and for the team. **Fluent in English**, with hands-on experience working with professionals from China, India, Trinidad and Tobago and the United States.
 
 ## Technical skills
 
-Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/LiveView · React · React Native · Swift · PostgreSQL · MySQL · SQL · HTML · CSS · REST APIs · Git
+Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/LiveView · React · React Native · Swift · PostgreSQL · MySQL · SQL · HTML · CSS · REST APIs · Git · LLMs · Prompt engineering · Claude Code · Claude (Enterprise)
 
 ## Interpersonal skills
 
@@ -33,6 +33,7 @@ Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/Liv
 
 **Postgraduate Degree in Data Analysis and Artificial Intelligence** — CESAR School
 *Jan 2025 — Mar 2026 (completed)*
+Applied training in data and AI, with emphasis on **large language models (LLMs)**, prompt engineering and generative AI tools in software development.
 
 **Systems Analysis and Development** — University of Fortaleza (UNIFOR)
 *Feb 2022 — Jul 2024*
@@ -50,6 +51,7 @@ Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/Liv
 - Cross-platform mobile app with React Native (Expo), React 19 and TypeScript, including an API client generated from OpenAPI, TanStack Query and real-time communication via WebSocket (Phoenix Channels).
 - Backend in Elixir/Phoenix (umbrella architecture) with PostgreSQL, integration with a HAPI FHIR server as the clinical data source and OAuth2/OIDC authentication (SMART on FHIR).
 - Features for exam organization, clinical questionnaires (FHIR Questionnaire) and AI-powered summarization.
+- Daily use of **Claude Code** and **Claude for Enterprise**: prompt engineering, code generation and review, documentation and faster delivery cycles.
 - Frontend/backend integration, Docker deployment and continuous maintenance focused on user experience.
 
 ### Backend Development Intern — AUDO · Tecnologia e Saúde
