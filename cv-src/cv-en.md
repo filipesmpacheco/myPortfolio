@@ -1,39 +1,59 @@
 # Filipe Souto Maior Pacheco
 
-**Full Stack Developer**
+**Mobile & Full Stack Developer** · React Native (iOS) · TypeScript · Elixir/Phoenix
 
-📞 +55 (85) 98198-7272 · ✉️ filipesmpacheco@gmail.com · 📍 Eusébio, Ceará — Brazil
-💼 linkedin.com/in/filipe-pacheco-551731a8 · 💻 github.com/filipesmpacheco · 🌐 filipesmpacheco.github.io/myPortfolio
++55 (85) 98198-7272 · filipesmpacheco@gmail.com · Eusébio, CE — Brazil
+LinkedIn: linkedin.com/in/filipe-pacheco-551731a8 · GitHub: github.com/filipesmpacheco · Portfolio: filipesmpacheco.github.io/myPortfolio
 
 ## Professional summary
 
-Full Stack Developer experienced in building web and mobile applications with **Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix and PostgreSQL**. I work at Audo — Tecnologia e Saúde on the development and evolution of a healthcare platform: implementing new features, maintaining the application, integrating REST APIs and improving the user experience. **Postgraduate in Data Analysis and Artificial Intelligence (CESAR School)**, with hands-on experience in **LLMs, prompt engineering, Claude Code and Claude for Enterprise**.
+Mobile and Full Stack Developer focused on **iOS and cross-platform apps in React Native (Expo) and TypeScript**, **REST API integration (OpenAPI, TanStack Query)**, backend endpoints in **Elixir/Phoenix and PostgreSQL**, and **automated testing (Jest, Playwright, Storybook/Vitest and Maestro)**.
 
-**Analytical, collaborative and problem-solving oriented**: I like to understand the business, propose improvements and build scalable solutions that create value for users and for the team. **Fluent in English**, with hands-on experience working with professionals from China, India, Trinidad and Tobago and the United States.
+**Postgraduate in Data Analysis and AI (CESAR School)**, using **Claude Code and Claude for Enterprise** daily across development, testing and code reviews. **Fluent in English** with international collaboration experience (USA, China, India and Trinidad and Tobago).
 
 ## Technical skills
 
-Angular · TypeScript · JavaScript · Ionic · Node.js · Elixir · Phoenix/LiveView · React · React Native · Swift · PostgreSQL · MySQL · SQL · HTML · CSS · REST APIs · Git · LLMs · Prompt engineering · Claude Code · Claude (Enterprise)
+- **Mobile & Frontend:** React Native · Expo · Expo Router · iOS (Xcode / Apple HealthKit) · React 19 · TypeScript · JavaScript · Zustand · TanStack Query · Figma · Angular · Ionic · HTML · CSS · Swift
+- **Backend & APIs:** Elixir · Phoenix / LiveView · Node.js · REST / BFF APIs · OpenAPI · WebSockets · HL7 FHIR
+- **Testing & Quality:** Jest · Playwright (E2E) · Storybook · Vitest · Maestro (iOS) · ExUnit
+- **Data & AI:** PostgreSQL · MySQL · Supabase · SQL · Python · Google Gemini API · LLMs · Prompt Engineering · Claude Code · Claude (Enterprise)
+- **Tools & Workflow:** Git · GitHub Actions · Bun · Technical Documentation / ADRs
 
-## Interpersonal skills
+## Professional experience
 
-- Analytical profile with attention to detail
-- Evidence-based, data-driven problem solving
-- Self-discipline, organization and self-control
-- Emotional stability and resilience under pressure
-- Individual initiative and autonomy
-- Collaboration and communication with multicultural teams
+### Full Stack & Mobile Developer — AUDO · Tecnologia e Saúde
 
-## Languages
+*Feb 2025 — Present*
 
-- Portuguese — native
-- English — fluent (daily conversation in international professional environments)
+- **iOS & cross-platform mobile app:** Continuous development of a digital health app in **React Native (Expo), React 19 and TypeScript**, including iOS builds in **Xcode**, **Apple HealthKit** integration, state management with **Zustand**, SDK maintenance and **Figma** UI implementation.
+- **APIs & backend:** Frontend/backend integration with typed REST APIs (**OpenAPI and TanStack Query**), concurrency handling (`If-Match`), and development of **REST/BFF endpoints in Elixir/Phoenix and PostgreSQL** (platform integrated with **HL7 FHIR**), including data aggregation/projections, worker fixes and **ExUnit tests**.
+- **Automated testing & documentation:** Built tests with **Jest**, stories and browser validation with **Storybook + Vitest**, **E2E suites with Playwright** (**GitHub Actions** CI) and **Maestro (iOS)**, plus **ADR** authorship, testing guide collaboration and testing rules for **Claude Code**.
+- **AI & internal tooling:** Daily use of **Claude Code and Claude for Enterprise** to accelerate delivery, testing and reviews; contributions to an internal **TypeScript/Bun monorepo** for product mapping.
+
+### Backend Development Intern — AUDO · Tecnologia e Saúde
+
+*Aug 2024 — Feb 2025*
+
+- Backend development with **Elixir/Phoenix and PostgreSQL**, supporting feature delivery, data modeling, REST APIs and bug fixes on the healthcare platform.
+
+### Frontend Web Developer — Blog do Bernardino
+
+*Apr 2020 — Apr 2021*
+
+- Built and maintained a responsive website with **HTML, CSS and Angular Material**.
+
+### Data Organization & Events — MasterMind Entretenimento (São Paulo, Brazil)
+
+*Sep 2019 — Apr 2020*
+
+- Managed and structured customer and employee databases in **MySQL Server** and coordinated corporate events.
+- International company representative at the **IAAPA Expo** in Orlando, USA (72h), conducting business interactions and sessions in English.
 
 ## Education
 
 **Postgraduate Degree in Data Analysis and Artificial Intelligence** — CESAR School
 *Jan 2025 — Mar 2026 (completed)*
-Applied training in data and AI, with emphasis on **large language models (LLMs)**, prompt engineering and generative AI tools in software development.
+Focused on **large language models (LLMs)**, prompt engineering and generative AI applied to software engineering.
 
 **Systems Analysis and Development** — University of Fortaleza (UNIFOR)
 *Feb 2022 — Jul 2024*
@@ -41,46 +61,16 @@ Applied training in data and AI, with emphasis on **large language models (LLMs)
 **Aeronautical Sciences** — University of Northern Paraná (UNOPAR)
 *Jul 2012 — Jul 2015*
 
-## Professional experience
+## Projects
 
-### Full Stack Developer — AUDO · Tecnologia e Saúde
+**HelpFlow AI — CESAR School** · `github.com/filipesmpacheco/helpflow`
+Automated help desk ticket triage built with **Python, Google Gemini API and Supabase (PostgreSQL)**, classifying category/urgency and benchmarking accuracy against ground truth.
 
-*Feb 2025 — Present*
+**Tindoria — Academic Platform**
+Platform connecting students with private tutors. Contributed to architecture, development and integration across modules.
 
-- Development of a digital health platform used by patients and professionals, with interoperability based on the HL7 FHIR R4 standard.
-- Cross-platform mobile app with React Native (Expo), React 19 and TypeScript, including an API client generated from OpenAPI, TanStack Query and real-time communication via WebSocket (Phoenix Channels).
-- Backend in Elixir/Phoenix (umbrella architecture) with PostgreSQL, integration with a HAPI FHIR server as the clinical data source and OAuth2/OIDC authentication (SMART on FHIR).
-- Features for exam organization, clinical questionnaires (FHIR Questionnaire) and AI-powered summarization.
-- Daily use of **Claude Code** and **Claude for Enterprise**: prompt engineering, code generation and review, documentation and faster delivery cycles.
-- Frontend/backend integration, Docker deployment and continuous maintenance focused on user experience.
+## Certifications & Languages
 
-### Backend Development Intern — AUDO · Tecnologia e Saúde
-
-*Aug 2024 — Feb 2025*
-
-- Backend development with Elixir and relational databases; support for features and fixes.
-
-### Frontend Web Developer — Blog do Bernardino
-
-*Apr 2020 — Apr 2021*
-
-- Website development with HTML, CSS and Angular Material.
-
-### Data Organization & Events — MasterMind Entretenimento (São Paulo, Brazil)
-
-*Sep 2019 — Apr 2020*
-
-- Managed customer and employee databases; implemented structures in MySQL Server.
-- Organized and took part in events across Brazil.
-- International company representative at the IAAPA Expo in Orlando, USA (72h).
-
-## Projects & certifications
-
-**Tindoria — academic platform**
-A platform connecting students with private tutors. Worked on the architecture, development and integration of the application modules.
-
-**Agile Explorer — IBM**
-25h · Jun 2023 — completed with honors, invited by a university professor.
-
-**International Representative — MasterMind Entretenimento**
-72h · Nov 2019 — corporate events and lectures in Orlando, USA.
+- **Agile Explorer — IBM** (25h · Jun 2023) — completed with honors, invited by a university professor.
+- **Portuguese:** Native
+- **English:** Fluent — daily communication in international environments (USA, China, India and Trinidad and Tobago).
