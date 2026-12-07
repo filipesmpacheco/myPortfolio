@@ -7,7 +7,7 @@ defmodule Filipe.Pacheco do
   problemas complexos em soluções elegantes.
   """
 
-  def stack, do: [:angular, :ionic, :typescript, :node, :elixir, :phoenix, :postgresql]
+  def stack, do: [:react_native, :ios, :typescript, :elixir, :phoenix, :postgresql, :jest, :playwright]
   def languages, do: %{pt: :native, en: :fluent}
   def location, do: "Eusébio, Ceará 🇧🇷"
   def status, do: {:building, "healthcare platform @ Audo"}

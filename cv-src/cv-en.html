@@ -4,103 +4,185 @@
 <meta charset="UTF-8" />
 <title>CV — Filipe Souto Maior Pacheco (EN)</title>
 <style>
-  @page { size: A4; margin: 0; }
+  @page { size: A4; margin: 13mm 15mm; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Helvetica Neue", Arial, sans-serif;
     color: #1f2328;
-    font-size: 10.2pt;
-    line-height: 1.45;
+    font-size: 9.5pt;
+    line-height: 1.46;
   }
-  .page { padding: 13mm 15mm; }
-  header { border-bottom: 3px solid #0969da; padding-bottom: 5mm; margin-bottom: 5mm; }
-  h1 { font-size: 21pt; letter-spacing: -0.02em; }
-  .role { font-size: 12pt; color: #0969da; font-weight: 600; margin-top: 1mm; }
-  .contact { margin-top: 2.5mm; color: #57606a; font-size: 9pt; }
-  .contact span { margin-right: 4mm; white-space: nowrap; }
+  header {
+    border-bottom: 2px solid #0969da;
+    padding-bottom: 3.5mm;
+    margin-bottom: 4.5mm;
+  }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 6mm;
+  }
+  h1 { font-size: 19pt; letter-spacing: -0.02em; line-height: 1.15; color: #111827; }
+  .role { font-size: 10.6pt; color: #0969da; font-weight: 600; margin-top: 1mm; }
+  .stack-line { font-size: 8.8pt; color: #57606a; margin-top: 0.6mm; }
+  .contact-right {
+    text-align: right;
+    font-size: 8.6pt;
+    color: #4b5563;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .header-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2.8mm;
+    padding-top: 2mm;
+    border-top: 1px solid #e5e7eb;
+    font-size: 8.4pt;
+  }
+  .header-links a {
+    color: #0550ae;
+    text-decoration: none;
+    font-weight: 500;
+    white-space: nowrap;
+  }
   h2 {
-    font-size: 11pt; text-transform: uppercase; letter-spacing: 0.08em;
-    color: #0969da; margin: 5mm 0 2mm; border-bottom: 1px solid #d0d7de; padding-bottom: 1mm;
+    font-size: 9.6pt;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #0969da;
+    margin: 5mm 0 2.2mm;
+    border-bottom: 1px solid #d8dee4;
+    padding-bottom: 0.8mm;
+    break-after: avoid;
+    page-break-after: avoid;
   }
-  h3 { font-size: 10.5pt; }
-  .meta { color: #57606a; font-size: 9pt; margin-bottom: 1mm; }
-  ul { padding-left: 5mm; margin: 1mm 0 3mm; }
-  li { margin-bottom: 0.8mm; }
-  .item { margin-bottom: 3mm; }
-  .two-col { display: flex; gap: 8mm; }
+  h3 { font-size: 9.8pt; color: #111827; font-weight: 600; }
+  .meta { color: #57606a; font-size: 8.6pt; margin-bottom: 1.2mm; }
+  ul { padding-left: 4.5mm; margin: 1mm 0 2mm; }
+  li { margin-bottom: 1.4mm; }
+  code { white-space: nowrap; font-size: 8.8pt; color: #374151; }
+  .item { margin-bottom: 3.5mm; break-inside: avoid; page-break-inside: avoid; }
+  .item.allow-break { break-inside: auto; page-break-inside: auto; }
+  .item-header { break-after: avoid; page-break-after: avoid; }
+  .summary + .summary { margin-top: 1.8mm; }
+  strong { color: #0550ae; font-weight: 600; }
+  .lead { color: #111827; font-weight: 600; }
+  .skills-table { display: flex; flex-direction: column; gap: 1.5mm; margin-top: 1mm; }
+  .skill-row { display: flex; gap: 3mm; font-size: 9pt; line-height: 1.4; }
+  .skill-label {
+    min-width: 34mm;
+    font-weight: 600;
+    color: #0550ae;
+    flex-shrink: 0;
+  }
+  .skill-values { color: #1f2328; }
+  .two-col { display: flex; gap: 8mm; margin-top: 1mm; }
   .two-col > div { flex: 1; }
-  .page-break { break-before: page; page-break-before: always; }
-  .pill-list { display: flex; flex-wrap: wrap; gap: 1.5mm; list-style: none; padding: 0; margin: 1mm 0 2mm; }
-  .pill-list li {
-    background: #eef4fb; color: #0550ae; border-radius: 999px;
-    padding: 0.6mm 3mm; font-size: 8.6pt; font-weight: 500; margin: 0;
-  }
-  p.summary + p.summary { margin-top: 1.6mm; }
-  strong { color: #0550ae; }
 </style>
 </head>
 <body>
-<div class="page">
   <header>
-    <h1>Filipe Souto Maior Pacheco</h1>
-    <p class="role">Full Stack Developer</p>
-    <p class="contact">
-      <span>📞 +55 (85) 98198-7272</span>
-      <span>✉️ filipesmpacheco@gmail.com</span>
-      <span>📍 Eusébio, Ceará — Brazil</span>
-      <span>💼 linkedin.com/in/filipe-pacheco-551731a8</span>
-      <span>💻 github.com/filipesmpacheco</span>
-      <span>🌐 filipesmpacheco.github.io/myPortfolio</span>
-    </p>
+    <div class="header-top">
+      <div>
+        <h1>Filipe Souto Maior Pacheco</h1>
+        <p class="role">Mobile &amp; Full Stack Developer</p>
+        <p class="stack-line">React Native (iOS) · TypeScript · Elixir/Phoenix · PostgreSQL</p>
+      </div>
+      <div class="contact-right">
+        <div>+55 (85) 98198-7272</div>
+        <div>filipesmpacheco@gmail.com</div>
+        <div>Eusébio, CE — Brazil</div>
+      </div>
+    </div>
+    <div class="header-links">
+      <a href="https://linkedin.com/in/filipe-pacheco-551731a8">linkedin.com/in/filipe-pacheco-551731a8</a>
+      <a href="https://github.com/filipesmpacheco">github.com/filipesmpacheco</a>
+      <a href="https://filipesmpacheco.github.io/myPortfolio">filipesmpacheco.github.io/myPortfolio</a>
+    </div>
   </header>
 
   <h2>Professional summary</h2>
   <p class="summary">
-    Full Stack Developer experienced in building web and mobile applications with
-    <strong>Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix and PostgreSQL</strong>. I work at Audo — Tecnologia e
-    Saúde on the development and evolution of a healthcare platform: implementing new features, maintaining the
-    application, integrating REST APIs and improving the user experience.
+    Mobile and Full Stack Developer focused on <strong>iOS and cross-platform apps in React Native (Expo) and TypeScript</strong>,
+    <strong>REST API integration (OpenAPI, TanStack Query)</strong>, backend endpoints in
+    <strong>Elixir/Phoenix and PostgreSQL</strong>, and <strong>automated testing (Jest, Playwright, Storybook/Vitest and Maestro)</strong>.
   </p>
   <p class="summary">
-    <strong>Analytical, collaborative and problem-solving oriented</strong>: I like to understand the business, propose
-    improvements and build scalable solutions that create value for users and for the team.
-    <strong>Fluent in English</strong>, with hands-on experience working with professionals from China, India,
-    Trinidad and Tobago and the United States.
+    <strong>Postgraduate in Data Analysis and AI (CESAR School)</strong>, using <strong>Claude Code and Claude for Enterprise</strong>
+    daily across development, testing and code reviews. <strong>Fluent in English</strong> with international collaboration experience (USA, China, India and Trinidad and Tobago).
   </p>
 
-  <div class="two-col">
-    <div>
-      <h2>Technical skills</h2>
-      <ul class="pill-list">
-        <li>Angular</li><li>TypeScript</li><li>JavaScript</li><li>Ionic</li>
-        <li>Node.js</li><li>Elixir</li><li>Phoenix / LiveView</li><li>React</li>
-        <li>React Native</li><li>Swift</li><li>PostgreSQL</li><li>MySQL</li><li>SQL</li>
-        <li>HTML</li><li>CSS</li><li>REST APIs</li><li>Git</li>
-      </ul>
+  <h2>Technical skills</h2>
+  <div class="skills-table">
+    <div class="skill-row">
+      <span class="skill-label">Mobile &amp; Frontend</span>
+      <span class="skill-values">React Native · Expo · Expo Router · iOS (Xcode / Apple HealthKit) · React 19 · TypeScript · JavaScript · Zustand · TanStack Query · Figma · Angular · Ionic · HTML · CSS · Swift</span>
     </div>
-    <div>
-      <h2>Interpersonal skills</h2>
-      <ul>
-        <li>Analytical profile with attention to detail</li>
-        <li>Evidence-based, data-driven problem solving</li>
-        <li>Self-discipline, organization and self-control</li>
-        <li>Emotional stability and resilience under pressure</li>
-        <li>Individual initiative and autonomy</li>
-        <li>Collaboration and communication with multicultural teams</li>
-      </ul>
+    <div class="skill-row">
+      <span class="skill-label">Backend &amp; APIs</span>
+      <span class="skill-values">Elixir · Phoenix / LiveView · Node.js · REST / BFF APIs · OpenAPI · WebSockets · HL7 FHIR</span>
+    </div>
+    <div class="skill-row">
+      <span class="skill-label">Testing &amp; Quality</span>
+      <span class="skill-values">Jest · Playwright (E2E) · Storybook · Vitest · Maestro (iOS) · ExUnit</span>
+    </div>
+    <div class="skill-row">
+      <span class="skill-label">Data &amp; AI</span>
+      <span class="skill-values">PostgreSQL · MySQL · Supabase · SQL · Python · Google Gemini API · LLMs · Prompt Engineering · Claude Code · Claude (Enterprise)</span>
+    </div>
+    <div class="skill-row">
+      <span class="skill-label">Tools &amp; Workflow</span>
+      <span class="skill-values">Git · GitHub Actions · Bun · Technical Documentation / ADRs</span>
     </div>
   </div>
 
-  <h2>Languages</h2>
-  <ul>
-    <li>Portuguese — native</li>
-    <li>English — fluent (daily conversation in international professional environments)</li>
-  </ul>
+  <h2>Professional experience</h2>
+  <div class="item allow-break">
+    <div class="item-header">
+      <h3>Full Stack &amp; Mobile Developer — AUDO · Tecnologia e Saúde</h3>
+      <p class="meta">Feb 2025 — Present</p>
+    </div>
+    <ul>
+      <li><span class="lead">iOS &amp; cross-platform mobile app:</span> Continuous development of a digital health app in <strong>React Native (Expo), React 19 and TypeScript</strong>, including iOS builds in <strong>Xcode</strong>, <strong>Apple HealthKit</strong> integration, state management with <strong>Zustand</strong>, SDK maintenance and <strong>Figma</strong> UI implementation.</li>
+      <li><span class="lead">APIs &amp; backend:</span> Frontend/backend integration with typed REST APIs (<strong>OpenAPI and TanStack Query</strong>), concurrency handling (<code>If-Match</code>), and development of <strong>REST/BFF endpoints in Elixir/Phoenix and PostgreSQL</strong> (platform integrated with <strong>HL7 FHIR</strong>), including data aggregation/projections, worker fixes and <strong>ExUnit tests</strong>.</li>
+      <li><span class="lead">Automated testing &amp; documentation:</span> Built tests with <strong>Jest</strong>, stories and browser validation with <strong>Storybook + Vitest</strong>, <strong>E2E suites with Playwright</strong> (<strong>GitHub Actions</strong> CI) and <strong>Maestro (iOS)</strong>, plus <strong>ADR</strong> authorship, testing guide collaboration and testing rules for <strong>Claude Code</strong>.</li>
+      <li><span class="lead">AI &amp; internal tooling:</span> Daily use of <strong>Claude Code and Claude for Enterprise</strong> to accelerate delivery, testing and reviews; contributions to an internal <strong>TypeScript/Bun monorepo</strong> for product mapping.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <h3>Backend Development Intern — AUDO · Tecnologia e Saúde</h3>
+    <p class="meta">Aug 2024 — Feb 2025</p>
+    <ul>
+      <li>Backend development with <strong>Elixir/Phoenix and PostgreSQL</strong>, supporting feature delivery, data modeling, REST APIs and bug fixes on the healthcare platform.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <h3>Frontend Web Developer — Blog do Bernardino</h3>
+    <p class="meta">Apr 2020 — Apr 2021</p>
+    <ul>
+      <li>Built and maintained a responsive website with <strong>HTML, CSS and Angular Material</strong>.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <h3>Data Organization &amp; Events — MasterMind Entretenimento (São Paulo, Brazil)</h3>
+    <p class="meta">Sep 2019 — Apr 2020</p>
+    <ul>
+      <li>Managed and structured customer and employee databases in <strong>MySQL Server</strong> and coordinated corporate events.</li>
+      <li>International company representative at the <strong>IAAPA Expo</strong> in Orlando, USA (72h), conducting business interactions and sessions in English.</li>
+    </ul>
+  </div>
 
   <h2>Education</h2>
   <div class="item">
     <h3>Postgraduate Degree in Data Analysis and Artificial Intelligence — CESAR School</h3>
     <p class="meta">Jan 2025 — Mar 2026 (completed)</p>
+    <p>Focused on <strong>large language models (LLMs)</strong>, prompt engineering and generative AI applied to software engineering.</p>
   </div>
   <div class="item">
     <h3>Systems Analysis and Development — University of Fortaleza (UNIFOR)</h3>
@@ -111,53 +193,27 @@
     <p class="meta">Jul 2012 — Jul 2015</p>
   </div>
 
-  <h2 class="page-break">Professional experience</h2>
-  <div class="item">
-    <h3>Full Stack Developer — AUDO · Tecnologia e Saúde</h3>
-    <p class="meta">Feb 2025 — Present</p>
-    <ul>
-      <li>Development of a digital health platform used by patients and professionals, with interoperability based on the HL7 FHIR R4 standard.</li>
-      <li>Cross-platform mobile app with React Native (Expo), React 19 and TypeScript, including an API client generated from OpenAPI, TanStack Query and real-time communication via WebSocket (Phoenix Channels).</li>
-      <li>Backend in Elixir/Phoenix (umbrella architecture) with PostgreSQL, integration with a HAPI FHIR server as the clinical data source and OAuth2/OIDC authentication (SMART on FHIR).</li>
-      <li>Features for exam organization, clinical questionnaires (FHIR Questionnaire) and AI-powered summarization.</li>
-      <li>Frontend/backend integration, Docker deployment and continuous maintenance focused on user experience.</li>
-    </ul>
+  <div class="two-col">
+    <div>
+      <h2>Projects</h2>
+      <div class="item">
+        <h3>HelpFlow AI — CESAR School</h3>
+        <p class="meta">github.com/filipesmpacheco/helpflow</p>
+        <p>Automated help desk ticket triage built with <strong>Python, Google Gemini API and Supabase (PostgreSQL)</strong>, classifying category/urgency and benchmarking accuracy against ground truth.</p>
+      </div>
+      <div class="item">
+        <h3>Tindoria — Academic Platform</h3>
+        <p>Platform connecting students with private tutors. Contributed to architecture, development and integration across modules.</p>
+      </div>
+    </div>
+    <div>
+      <h2>Certifications &amp; Languages</h2>
+      <ul>
+        <li><strong>Agile Explorer — IBM</strong> (25h · Jun 2023) — completed with honors, invited by a university professor.</li>
+        <li><strong>Portuguese:</strong> Native</li>
+        <li><strong>English:</strong> Fluent — daily communication in international environments (USA, China, India and Trinidad and Tobago).</li>
+      </ul>
+    </div>
   </div>
-  <div class="item">
-    <h3>Backend Development Intern — AUDO · Tecnologia e Saúde</h3>
-    <p class="meta">Aug 2024 — Feb 2025</p>
-    <ul>
-      <li>Backend development with Elixir and relational databases; support for features and fixes.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Frontend Web Developer — Blog do Bernardino</h3>
-    <p class="meta">Apr 2020 — Apr 2021</p>
-    <ul>
-      <li>Website development with HTML, CSS and Angular Material.</li>
-    </ul>
-  </div>
-  <div class="item">
-    <h3>Data Organization &amp; Events — MasterMind Entretenimento (São Paulo, Brazil)</h3>
-    <p class="meta">Sep 2019 — Apr 2020</p>
-    <ul>
-      <li>Managed customer and employee databases; implemented structures in MySQL Server.</li>
-      <li>International company representative at the IAAPA Expo in Orlando, USA (72h).</li>
-    </ul>
-  </div>
-  <h2>Projects &amp; certifications</h2>
-  <div class="item">
-    <h3>Tindoria — academic platform</h3>
-    <p>A platform connecting students with private tutors. Worked on the architecture, development and integration of the application modules.</p>
-  </div>
-  <div class="item">
-    <h3>Agile Explorer — IBM</h3>
-    <p class="meta">25h · Jun 2023 — completed with honors, invited by a university professor.</p>
-  </div>
-  <div class="item">
-    <h3>International Representative — MasterMind Entretenimento</h3>
-    <p class="meta">72h · Nov 2019 — corporate events and lectures in Orlando, USA.</p>
-  </div>
-</div>
 </body>
 </html>

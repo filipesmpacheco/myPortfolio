@@ -5,7 +5,7 @@
  */
 const translations = {
   pt: {
-    'meta.title': 'Filipe Pacheco — Desenvolvedor Full Stack',
+    'meta.title': 'Filipe Pacheco — Desenvolvedor Mobile & Full Stack',
     'nav.about': 'Sobre',
     'nav.skills': 'Habilidades',
     'nav.experience': 'Experiência',
@@ -14,18 +14,18 @@ const translations = {
     'nav.contact': 'Contato',
 
     'hero.greeting': 'Olá, eu sou',
-    'hero.role': 'Desenvolvedor Full Stack',
+    'hero.role': 'Desenvolvedor Mobile & Full Stack',
     'hero.tagline':
-      'Apaixonado por tecnologia e por transformar problemas complexos em soluções elegantes. Construo aplicações web e mobile que geram valor real para pessoas e negócios.',
+      'Construo aplicativos iOS/multiplataforma com React Native e TypeScript, integro e desenvolvo APIs REST/BFF e garanto qualidade com testes automatizados e engenharia assistida por IA.',
     'hero.cta.contact': 'Fale comigo',
     'hero.cta.cv': 'Baixar currículo',
     'hero.location': 'Eusébio, Ceará — Brasil',
 
     'about.title': 'Sobre mim',
     'about.p1':
-      'Sou Desenvolvedor Full Stack com experiência no desenvolvimento de aplicações web e mobile, utilizando Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix e PostgreSQL. Atualmente trabalho na Audo — Tecnologia e Saúde, contribuindo para a evolução de uma plataforma de saúde: implemento novas funcionalidades, mantenho a aplicação, integro APIs e aprimoro a experiência dos usuários.',
+      'Sou Desenvolvedor Mobile e Full Stack com foco em aplicativos iOS/multiplataforma em React Native (Expo) e TypeScript, integração com APIs REST (OpenAPI, TanStack Query), desenvolvimento de endpoints em Elixir/Phoenix e PostgreSQL e testes automatizados (Jest, Playwright, Storybook/Vitest e Maestro).',
     'about.p2':
-      'Meu perfil é analítico, disciplinado e voltado para a resolução de problemas. Gosto de entender o negócio a fundo, propor melhorias e desenvolver soluções escaláveis e de fácil manutenção. Tomo decisões com base em dados e evidências, mantenho a calma sob pressão e tenho autonomia para conduzir entregas de ponta a ponta.',
+      'Sou pós-graduado em Análise de Dados e Inteligência Artificial pela CESAR School e utilizo diariamente Claude Code e Claude empresarial no ciclo de desenvolvimento, testes e revisões. Meu perfil é analítico, disciplinado e voltado para decisões baseadas em evidências.',
     'about.p3':
       'Tenho fluência em inglês e experiência real de trabalho em ambientes internacionais — já colaborei com profissionais da China, Índia, Trinidad e Tobago e Estados Unidos, incluindo a representação de empresa na IAAPA Expo em Orlando (EUA).',
     'about.highlight1.title': 'Perfil analítico',
@@ -40,10 +40,12 @@ const translations = {
 
     'skills.title': 'Habilidades',
     'skills.tech.title': 'Técnicas',
-    'skills.frontend': 'Frontend',
-    'skills.backend': 'Backend',
-    'skills.mobile': 'Mobile',
+    'skills.mobile': 'Mobile & iOS',
+    'skills.frontend': 'Frontend & UI',
+    'skills.backend': 'Backend & APIs',
+    'skills.testing': 'Testes & Qualidade',
     'skills.data': 'Dados & IA',
+    'skills.devops': 'Ferramentas & Fluxo',
     'skills.soft.title': 'Interpessoais',
     'skills.soft.1.title': 'Resolução de problemas',
     'skills.soft.1.text': 'Entendo o problema antes da solução — analiso cenários, avalio evidências e proponho o caminho de maior valor.',
@@ -60,19 +62,18 @@ const translations = {
 
     'experience.title': 'Experiência profissional',
     'experience.current': 'Atual',
-    'exp.audo2.role': 'Desenvolvedor Full Stack',
+    'exp.audo2.role': 'Desenvolvedor Full Stack & Mobile',
     'exp.audo2.company': 'AUDO — Tecnologia e Saúde',
     'exp.audo2.period': 'Fev 2025 — Presente',
-    'exp.audo2.d1': 'Desenvolvimento de plataforma de saúde digital utilizada por pacientes e profissionais, com interoperabilidade baseada no padrão HL7 FHIR R4.',
-    'exp.audo2.d2': 'App mobile multiplataforma com React Native (Expo), React 19 e TypeScript, incluindo cliente de API gerado a partir de OpenAPI, TanStack Query e comunicação em tempo real via WebSocket (Phoenix Channels).',
-    'exp.audo2.d3': 'Backend em Elixir/Phoenix (arquitetura umbrella) com PostgreSQL, integração com servidor HAPI FHIR como fonte de dados clínicos e autenticação OAuth2/OIDC (SMART on FHIR).',
-    'exp.audo2.d4': 'Funcionalidades de organização de exames, questionários clínicos (FHIR Questionnaire) e sumarização com IA.',
-    'exp.audo2.d5': 'Integração frontend/backend, deploy com Docker e manutenção contínua com foco na experiência do usuário.',
+    'exp.audo2.d1': 'App iOS e multiplataforma de saúde digital em React Native (Expo), React 19 e TypeScript, incluindo builds iOS no Xcode, integração com Apple HealthKit, Zustand, manutenção de SDK e implementação de interfaces do Figma.',
+    'exp.audo2.d2': 'Integração frontend/backend com APIs REST tipadas (OpenAPI e TanStack Query), tratamento de conflitos (If-Match) e desenvolvimento de endpoints REST/BFF em Elixir/Phoenix e PostgreSQL (plataforma integrada a HL7 FHIR), com agregação/projeção de dados, ajustes em workers e testes em ExUnit.',
+    'exp.audo2.d3': 'Testes automatizados e documentação: Jest, stories e validação com Storybook + Vitest, fluxos E2E com Playwright (CI no GitHub Actions) e Maestro (iOS), além de autoria de ADR, colaboração no guia de testes e regras de teste para Claude Code.',
+    'exp.audo2.d4': 'Uso diário de Claude Code e Claude empresarial para acelerar entregas, testes e revisões; contribuições em monorepo TypeScript/Bun interno de mapeamento de produto.',
     'exp.audo1.role': 'Estagiário de Desenvolvimento Backend',
     'exp.audo1.company': 'AUDO — Tecnologia e Saúde',
     'exp.audo1.period': 'Ago 2024 — Fev 2025',
-    'exp.audo1.d1': 'Desenvolvimento backend com Elixir e bancos de dados relacionais.',
-    'exp.audo1.d2': 'Apoio à implementação de funcionalidades e correções na plataforma de saúde.',
+    'exp.audo1.d1': 'Desenvolvimento backend com Elixir/Phoenix e PostgreSQL.',
+    'exp.audo1.d2': 'Apoio à implementação de funcionalidades, modelagem de dados, integração de APIs REST e correções na plataforma de saúde.',
     'exp.blog.role': 'Desenvolvedor Frontend Web',
     'exp.blog.company': 'Blog do Bernardino',
     'exp.blog.period': 'Abr 2020 — Abr 2021',
@@ -85,13 +86,18 @@ const translations = {
     'exp.mm.d3': 'Representante internacional da empresa na IAAPA Expo em Orlando, EUA (72h).',
 
     'projects.title': 'Projetos em destaque',
+    'proj.helpflow.title': 'HelpFlow AI',
+    'proj.helpflow.text':
+      'Solução de triagem automática de chamados de help desk desenvolvida como projeto integrador na CESAR School. Orquestra Python, Google Gemini API e Supabase (PostgreSQL) para classificar chamados em texto livre por categoria e urgência, persistir resultados e mensurar acurácia frente a um gabarito.',
+    'proj.helpflow.tag': 'Pós-graduação · CESAR School',
+    'proj.helpflow.link': 'Ver no GitHub →',
     'proj.tindoria.title': 'Tindoria',
     'proj.tindoria.text':
       'Plataforma que conecta estudantes a professores particulares, desenvolvida durante a graduação. Participei da arquitetura, do desenvolvimento e da integração dos módulos da aplicação.',
     'proj.tindoria.tag': 'Projeto acadêmico',
     'proj.health.title': 'Audo',
     'proj.health.text':
-      'Plataforma de saúde digital da Audo que aproxima médicos e pacientes, centralizando a jornada de saúde em um só lugar. Atuo na implementação de novas funcionalidades, integrações com APIs e na evolução contínua da experiência dos usuários. Detalhes do produto sob confidencialidade.',
+      'Plataforma de saúde digital da Audo que aproxima médicos e pacientes. Atuo no app iOS/multiplataforma em React Native (Apple HealthKit, Xcode, OpenAPI, TanStack Query), em testes automatizados (Jest, Storybook, Playwright, Maestro) e em endpoints REST/BFF em Elixir/Phoenix. Detalhes do produto sob confidencialidade.',
     'proj.health.tag': 'Profissional',
 
     'education.title': 'Formação e certificações',
@@ -131,7 +137,7 @@ const translations = {
   },
 
   en: {
-    'meta.title': 'Filipe Pacheco — Full Stack Developer',
+    'meta.title': 'Filipe Pacheco — Mobile & Full Stack Developer',
     'nav.about': 'About',
     'nav.skills': 'Skills',
     'nav.experience': 'Experience',
@@ -140,18 +146,18 @@ const translations = {
     'nav.contact': 'Contact',
 
     'hero.greeting': "Hi, I'm",
-    'hero.role': 'Full Stack Developer',
+    'hero.role': 'Mobile & Full Stack Developer',
     'hero.tagline':
-      'Passionate about technology and about turning complex problems into elegant solutions. I build web and mobile applications that create real value for people and businesses.',
+      'I build iOS & cross-platform apps with React Native and TypeScript, integrate and develop REST/BFF APIs, and ensure quality through automated testing and AI-assisted engineering.',
     'hero.cta.contact': 'Get in touch',
     'hero.cta.cv': 'Download resume',
     'hero.location': 'Eusébio, Ceará — Brazil',
 
     'about.title': 'About me',
     'about.p1':
-      'I am a Full Stack Developer experienced in building web and mobile applications with Angular, Ionic, TypeScript, Node.js, Elixir/Phoenix and PostgreSQL. I currently work at Audo — Tecnologia e Saúde, helping evolve a healthcare platform: implementing new features, maintaining the application, integrating APIs and improving the user experience.',
+      'I am a Mobile and Full Stack Developer focused on iOS & cross-platform apps in React Native (Expo) and TypeScript, REST API integration (OpenAPI, TanStack Query), backend endpoints in Elixir/Phoenix and PostgreSQL, and automated testing (Jest, Playwright, Storybook/Vitest and Maestro).',
     'about.p2':
-      'My profile is analytical, disciplined and problem-solving oriented. I like to deeply understand the business, propose improvements and build scalable, maintainable solutions. I make decisions based on data and evidence, stay calm under pressure and have the autonomy to drive deliveries end to end.',
+      'I hold a Postgraduate Degree in Data Analysis and Artificial Intelligence (CESAR School) and use Claude Code and Claude for Enterprise daily across development, testing and code reviews. My profile is analytical, disciplined and grounded in evidence-based decisions.',
     'about.p3':
       'I am fluent in English with real experience working in international environments — I have collaborated with professionals from China, India, Trinidad and Tobago and the United States, including representing a company at the IAAPA Expo in Orlando (USA).',
     'about.highlight1.title': 'Analytical profile',
@@ -166,10 +172,12 @@ const translations = {
 
     'skills.title': 'Skills',
     'skills.tech.title': 'Technical',
-    'skills.frontend': 'Frontend',
-    'skills.backend': 'Backend',
-    'skills.mobile': 'Mobile',
+    'skills.mobile': 'Mobile & iOS',
+    'skills.frontend': 'Frontend & UI',
+    'skills.backend': 'Backend & APIs',
+    'skills.testing': 'Testing & Quality',
     'skills.data': 'Data & AI',
+    'skills.devops': 'Tools & Workflow',
     'skills.soft.title': 'Interpersonal',
     'skills.soft.1.title': 'Problem solving',
     'skills.soft.1.text': 'I understand the problem before the solution — analyzing scenarios, weighing evidence and proposing the highest-value path.',
@@ -186,19 +194,18 @@ const translations = {
 
     'experience.title': 'Professional experience',
     'experience.current': 'Current',
-    'exp.audo2.role': 'Full Stack Developer',
+    'exp.audo2.role': 'Full Stack & Mobile Developer',
     'exp.audo2.company': 'AUDO — Tecnologia e Saúde',
     'exp.audo2.period': 'Feb 2025 — Present',
-    'exp.audo2.d1': 'Development of a digital health platform used by patients and professionals, with interoperability based on the HL7 FHIR R4 standard.',
-    'exp.audo2.d2': 'Cross-platform mobile app with React Native (Expo), React 19 and TypeScript, including an API client generated from OpenAPI, TanStack Query and real-time communication via WebSocket (Phoenix Channels).',
-    'exp.audo2.d3': 'Backend in Elixir/Phoenix (umbrella architecture) with PostgreSQL, integration with a HAPI FHIR server as the clinical data source and OAuth2/OIDC authentication (SMART on FHIR).',
-    'exp.audo2.d4': 'Features for exam organization, clinical questionnaires (FHIR Questionnaire) and AI-powered summarization.',
-    'exp.audo2.d5': 'Frontend/backend integration, Docker deployment and continuous maintenance focused on user experience.',
+    'exp.audo2.d1': 'iOS & cross-platform digital health app in React Native (Expo), React 19 and TypeScript, including iOS builds in Xcode, Apple HealthKit integration, Zustand, SDK maintenance and Figma UI implementation.',
+    'exp.audo2.d2': 'Frontend/backend integration with typed REST APIs (OpenAPI and TanStack Query), concurrency handling (If-Match), and development of REST/BFF endpoints in Elixir/Phoenix and PostgreSQL (platform integrated with HL7 FHIR), including data aggregation/projections, worker fixes and ExUnit tests.',
+    'exp.audo2.d3': 'Automated testing & documentation: Jest, stories and browser validation with Storybook + Vitest, E2E suites with Playwright (GitHub Actions CI) and Maestro (iOS), plus ADR authorship, testing guide collaboration and testing rules for Claude Code.',
+    'exp.audo2.d4': 'Daily use of Claude Code and Claude for Enterprise to accelerate delivery, testing and reviews; contributions to an internal TypeScript/Bun product mapping monorepo.',
     'exp.audo1.role': 'Backend Development Intern',
     'exp.audo1.company': 'AUDO — Tecnologia e Saúde',
     'exp.audo1.period': 'Aug 2024 — Feb 2025',
-    'exp.audo1.d1': 'Backend development with Elixir and relational databases.',
-    'exp.audo1.d2': 'Support for feature implementation and fixes on the healthcare platform.',
+    'exp.audo1.d1': 'Backend development with Elixir/Phoenix and PostgreSQL.',
+    'exp.audo1.d2': 'Supported feature implementation, data modeling, REST API integrations and bug fixes on the healthcare platform.',
     'exp.blog.role': 'Frontend Web Developer',
     'exp.blog.company': 'Blog do Bernardino',
     'exp.blog.period': 'Apr 2020 — Apr 2021',
@@ -211,13 +218,18 @@ const translations = {
     'exp.mm.d3': 'International company representative at the IAAPA Expo in Orlando, USA (72h).',
 
     'projects.title': 'Featured projects',
+    'proj.helpflow.title': 'HelpFlow AI',
+    'proj.helpflow.text':
+      'Automated help desk ticket triage built as a capstone project at CESAR School. Combines Python, Google Gemini API and Supabase (PostgreSQL) to classify free-text support tickets by category and urgency, persist results and benchmark accuracy against ground truth.',
+    'proj.helpflow.tag': 'Postgraduate · CESAR School',
+    'proj.helpflow.link': 'View on GitHub →',
     'proj.tindoria.title': 'Tindoria',
     'proj.tindoria.text':
       'A platform connecting students with private tutors, built during my degree. I worked on the architecture, development and integration of the application modules.',
     'proj.tindoria.tag': 'Academic project',
     'proj.health.title': 'Audo',
     'proj.health.text':
-      "Audo's digital health platform that brings doctors and patients closer together, centralizing the health journey in one place. I work on new features, API integrations and the continuous evolution of the user experience. Product details under NDA.",
+      "Audo's digital health platform connecting doctors and patients. I work on the iOS/cross-platform React Native app (Apple HealthKit, Xcode, OpenAPI, TanStack Query), automated tests (Jest, Storybook, Playwright, Maestro) and REST/BFF endpoints in Elixir/Phoenix. Product details under NDA.",
     'proj.health.tag': 'Professional',
 
     'education.title': 'Education & certifications',
